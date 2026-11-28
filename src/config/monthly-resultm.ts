@@ -146,4 +146,13 @@ export const MONTHLY_RESULTM: MonthlyResultmEntry[] = [
 		monthlyProfit: -9009.0,
 		growthPercentage: -0.0456,
 	},
+	{
+		month: '2026-11-01',
+		contribution: 155862.0,
+		wallet: 194717.0,
+		profit: 38855.0,
+		profitPercentage: 0.2493,
+		monthlyProfit: 4507.0,
+		growthPercentage: 0.0237,
+	},
 ];
